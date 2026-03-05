@@ -1,0 +1,43 @@
+<?php
+session_start();
+
+require 'autoload.php';
+
+
+$auth = new Auth();
+
+if (isset($_POST['login'])) {
+    $loginInput = trim($_POST['email']); 
+    $wachtwoord = $_POST['wachtwoord'];
+
+    $loginSucces = $auth->login($loginInput, $wachtwoord);
+
+    if ($loginSucces) {
+
+        header("Location: MijnReserveringenFront.php");
+        exit;
+    } else {
+        $melding = "Naam/Email of wachtwoord verkeerd!";
+    }
+}
+?>
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+        <link rel="icon" href="Images/conifav.png" type="image/png">
+</head>
+<body>
+<form id="form-container" method="post" action="">
+    <h2>Login</h2>
+    <input type="text" name="email" placeholder="Email of naam" required>
+    <input type="password" name="wachtwoord" placeholder="Wachtwoord" required>
+    <button type="submit" name="login">Login</button>
+    <p>Heb je nog geen account? <a href="register.php">Registreer hier</a></p>
+    <?php if(isset($melding)) echo "<p class='melding'>$melding</p>"; ?>
+</form>
+</body>
+</html>
