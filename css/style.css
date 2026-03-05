@@ -1,0 +1,749 @@
+/* ------------------ GLOBAL ------------------ */
+body {
+  margin: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: #0b0b0b;
+  color: #f2f2f2;
+}
+
+
+
+a {
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+
+.cinema-header {
+  background: #0d0d0d;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 60px;
+  border-bottom: 1px solid rgba(255, 60, 60, 0.25);
+}
+
+
+.nav-links {
+  display: flex;
+  gap: 40px;
+}
+
+.nav-links a {
+  color: #d8d8d8;
+  font-weight: 500;
+  font-size: 1.05rem;
+  letter-spacing: 0.3px;
+  position: relative;
+}
+
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: #ff2a2a;
+  left: 0;
+  bottom: -4px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ffffff;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Search icon */
+.search-icon i {
+  font-size: 1.5rem;
+  color: #ff3a3a;
+  cursor: pointer;
+}
+
+.search-icon i:hover {
+  color: #ff6060;
+}
+
+.login-link {
+  color: #ffffff;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.login-link:hover {
+  color: #ff3a3a;
+}
+
+
+.cinema-footer {
+  background-color: #0d0d0d;
+  position: relative;
+  padding: 50px 60px;
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid rgba(255, 60, 60, 0.25);
+  overflow: hidden;
+}
+
+
+.cinema-footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(50, 0, 0, 0.15);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.footer-left, .footer-center, .footer-right {
+  position: relative;
+  z-index: 1;
+}
+
+
+.footer-logo {
+  height: 120px;
+  width: auto;
+  opacity: 0.9;
+  transition: 0.3s;
+}
+
+.footer-logo:hover {
+  opacity: 1;
+}
+
+.footer-left, .footer-center, .footer-right {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+
+.cinema-footer h4 {
+  color: #ff3a3a;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
+}
+
+/* Footer links */
+.cinema-footer a {
+  color: #ffffff;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.cinema-footer a:hover {
+  color: #ff3a3a;
+}
+
+
+.socials {
+  display: flex;
+  gap: 20px;
+}
+
+.socials a {
+  color: #cfcfcf;
+  font-size: 1.5rem;
+  transition: 0.3s;
+}
+
+.socials a:hover {
+  color: #ff3a3a;
+}
+
+/*header and footer styles end here*/
+
+/* ------------------ MAIN CONTENT ------------------ */
+
+
+#form-container {
+    background-color: #ffffff; 
+    padding: 30px;
+    max-width: 400px;
+    margin: 100px auto; 
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+
+#form-container h2 {
+    color: #b30000; 
+    margin-bottom: 20px;
+}
+
+
+#form-container input[type="text"],
+#form-container input[type="email"],
+#form-container input[type="password"] {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #b30000;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+
+#form-container button {
+    background-color: #b30000; 
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#form-container button:hover {
+    background-color: #ff0000; 
+}
+
+
+#form-container a {
+    color: #b30000;
+    text-decoration: none;
+}
+
+#form-container a:hover {
+    text-decoration: underline;
+}
+
+
+#form-container p.melding {
+    color: #b30000;
+    margin-top: 10px;
+}
+
+/*log and registration form styles end here*/
+
+/* Container */
+#form-container {
+    width: 350px;
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 30px;
+    margin: 40px auto;
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.08);
+    font-family: Arial, sans-serif;
+}
+
+/* Title */
+#form-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+/* Inputs */
+#form-container input,
+#form-container select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px 0;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+#form-container input:focus,
+#form-container select:focus {
+    border-color: #4e6af0;
+    box-shadow: 0 0 6px rgba(78,106,240,0.3);
+    outline: none;
+}
+
+/* Button */
+#form-container button {
+    width: 100%;
+    padding: 12px;
+    background: #f04e4e;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#form-container button:hover {
+    background: #d03232;
+}
+
+/* Link */
+#form-container p {
+    text-align: center;
+    margin-top: 15px;
+    color: #444;
+}
+#form-container a {
+    color: #f04e4e;
+    text-decoration: none;
+}
+
+/* Meldingen */
+.melding {
+    color: #d62828;
+    text-align: center;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+
+
+/* Dropdown styling */
+#form-container select {
+    background-color: #f8f8f8;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    cursor: pointer;
+    padding: 12px;
+}
+
+#form-container select:hover {
+    border-color: #f13f3f;
+}
+
+#form-container select:focus {
+    border-color: #ff4040;
+    box-shadow: 0 0 6px rgba(220, 48, 48, 0.3);
+    outline: none;
+}
+
+
+ /* profiel * /
+
+ /* Algemene styling tabel en formulieren */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+input, select, button {
+    padding: 8px;
+    margin: 5px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background-color: #4e6af0;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #3a53c7;
+}
+
+.melding {
+    color: #d62828;
+    margin-top: 10px;
+}
+
+/* Header Styling */
+header {
+    background: #0d0d0d;
+    padding: 18px 60px;
+    border-bottom: 1px solid rgba(255, 60, 60, 0.25);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+header nav a {
+    color: #d8d8d8;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.05rem;
+    letter-spacing: 0.3px;
+    position: relative;
+    padding: 8px 0;
+}
+
+header nav a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #ff2a2a;
+    left: 0;
+    bottom: -4px;
+    transition: 0.3s;
+}
+
+header nav a:hover {
+    color: #ffffff;
+}
+
+header nav a:hover::after {
+    width: 100%;
+}
+
+header nav a:first-child {
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-right: auto;
+}
+
+header nav span {
+    color: #d8d8d8;
+    font-size: 1rem;
+    margin-left: auto;
+    margin-right: 20px;
+}
+
+/* Admin styles--------------------------------------------------------------------------*/
+.admin-title {
+    color: #fff;
+    font-size: 2rem;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #ff2a2a;
+    padding-bottom: 10px;
+}
+
+.admin-section {
+    background: #1a1a1a;
+    border: 1px solid rgba(255,60,60,.3);
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.admin-section h3 {
+    color: #ff2a2a;
+    margin-bottom: 15px;
+}
+
+.admin-form input,
+.admin-form select,
+.film-form input,
+.film-form select {
+    background: #0b0b0b;
+    border: 1px solid #b30000;
+    color: #fff;
+    padding: 10px;
+    border-radius: 6px;
+    width: 100%;
+    margin-bottom: 12px;
+}
+
+.admin-form input:focus,
+.film-form input:focus {
+    border-color: #ff2a2a;
+}
+
+.btn-submit,
+.btn-update,
+.btn-delete,
+.btn-delete-film {
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn-submit { background: #ff2a2a; color:#fff; }
+.btn-update { background: #ff2a2a; color:#fff; }
+.btn-delete { background: #b30000; color:#fff; }
+.btn-delete-film { background:#b30000; color:#fff; width:100%; }
+
+.admin-table {
+    width: 100%;
+    background: #0b0b0b;
+    border-collapse: collapse;
+}
+
+.admin-table th {
+    background: #ff2a2a;
+    color: #fff;
+    padding: 10px;
+}
+
+.admin-table td {
+    padding: 10px;
+    color: #ddd;
+    border-bottom: 1px solid rgba(255,60,60,.2);
+}
+
+ .films-grid {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fill,minmax(250px,1fr));
+}
+
+.film-card {
+    background: #1a1a1a;
+    border: 1px solid rgba(255,60,60,.3);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.film-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.no-image {
+    background: #333;
+    color: #aaa;
+    height: 200px;
+    display: flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.film-info { padding: 15px; color:#fff; }
+.film-info strong { color:#ff2a2a; } */ */
+
+
+/* Admin split screen */
+.admin-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap; /* mobiel-friendly */
+}
+
+.admin-column {
+    flex: 1 1 450px; /* min 450px breed, groeit mee */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Films-grid binnen rechter kolom */
+.films-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-height: 75vh;
+    overflow-y: auto; /* scrollen als er veel films zijn */
+}
+
+/* Film card */
+.film-card {
+    background: #1a1a1a;
+    border: 1px solid rgba(255,60,60,.3);
+    border-radius: 10px;
+    overflow: hidden;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Film info inputs */
+.film-info input {
+    width: 100%;
+    padding: 6px;
+    margin-bottom: 6px;
+    border-radius: 6px;
+    border: 1px solid #b30000;
+    background: #0b0b0b;
+    color: #fff;
+}
+
+/* Buttons */
+.btn-update, .btn-delete, .btn-submit, .btn-delete-film {
+    width: 100%;
+    margin-bottom: 5px;
+}
+
+.scroll-tabs {
+    
+    display: flex; 
+    overflow-x: auto; 
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+    border-bottom: 1px solid rgba(255, 42, 42, 0.4); 
+    margin-bottom: 25px;
+    padding-bottom: 5px; 
+    scroll-behavior: smooth; 
+}
+
+/* Verbergt de scrollbar voor Chrome/Safari */
+.scroll-tabs::-webkit-scrollbar {
+    display: none;
+}
+
+.tab-btn {
+    /* Zorgt ervoor dat buttons niet krimpen en naast elkaar blijven staan */
+    flex-shrink: 0; 
+    
+    /* Maakt de buttons strak en minimalistisch */
+    background: none;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 1.05rem;
+    color: #d8d8d8; /* Lichtgrijze tekst */
+    font-weight: 500;
+    transition: color 0.2s, border-bottom 0.2s;
+    
+    margin-right: 15px; 
+    outline: none; /* Verwijdert focus-rand */
+}
+
+.tab-btn.active {
+    color: #ff2a2a; /* Rode accentkleur */
+    border-bottom: 3px solid #ff2a2a;
+    font-weight: 600;
+}
+
+.tab-btn:hover:not(.active) {
+    color: #ffffff; 
+}
+
+/* Zorg dat secties netjes scrollen */
+.switch-section {
+    max-height: 75vh;
+    overflow-y: auto;
+}
+
+.films-grid {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fill,minmax(200px,1fr));
+}
+
+
+.film-card {
+    background: #1a1a1a;
+    border: 1px solid rgba(255,60,60,0.3);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.film-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(255, 42, 42, 0.3);
+}
+
+
+.film-img {
+    width: 100%;
+    height: 150px; 
+    object-fit: cover;
+    display: block;
+    border-bottom: 1px solid rgba(255,60,60,0.3);
+}
+
+
+.no-image {
+    background: #333;
+    color: #aaa;
+    height: 150px; 
+    display: flex;
+    align-items:center;
+    justify-content:center;
+    font-size: 14px;
+    text-align: center;
+}
+
+
+.film-info {
+    padding: 12px;
+    color: #fff;
+}
+
+.film-info h4 {
+    margin: 0 0 8px 0;
+    font-size: 1rem;
+    color: #ff2a2a;
+}
+
+.film-info p {
+    margin: 4px 0;
+    font-size: 0.85rem;
+    color: #ccc;
+}
+
+/* Buttons */
+.film-info button {
+    margin-top: 6px;
+    width: 100%;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+} */
+
+.btn-update {
+    background-color: #ff2a2a;
+    color: #fff;
+    border: none;
+}
+
+.btn-update:hover {
+    background-color: #d02727;
+}
+
+.btn-delete-film {
+    background-color: #b30000;
+    color: #fff;
+}
+
+.btn-delete-film:hover {
+    background-color: #7f0000;
+}
+
+/* Film update inputs compact */
+.film-info form input[type="text"],
+.film-info form input[type="date"],
+.film-info form input[type="file"] {
+    width: 100%;
+    margin-bottom: 6px;
+    padding: 6px;
+    border-radius: 6px;
+    border: 1px solid #555;
+    background: #0b0b0b;
+    color: #fff;
+    font-size: 0.85rem;
+} 
+
+
+
+
+/* account style--------------------------------------------------------------------------*/
+
+
+/* FILMS PAGINA — strakke moderne layout */
